@@ -1,0 +1,9 @@
+# ---- 历史备份 / 版本快照，不进仓库 ----
+*_PREv19.png
+*_BACKUP.png
+
+# ---- OS / 编辑器 ----
+.DS_Store
+Thumbs.db
+*.swp
+*~

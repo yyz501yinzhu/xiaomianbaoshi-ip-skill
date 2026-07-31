@@ -1,0 +1,6 @@
+interface:
+  display_name: "小面包师配图"
+  short_description: "为中文文章生成小面包师IP风格、手绘黑线稿彩铅绘本风、藏蓝×鼠尾草绿×复古红×银主题色、温暖灵动的手绘正文配图资产"
+  default_prompt: "Use $ian-xiaohei-illustrations to 为这篇中文文章设计并生成几张小面包师手绘绘本风正文配图。"
+policy:
+  allow_implicit_invocation: true
